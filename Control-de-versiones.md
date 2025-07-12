@@ -7,3 +7,5 @@
 | 3   | 2025-06-10  | 0.4     | Se integraron botones para la importación de documentos PDF como legales.                        | Aprobado  | Verificado formato y estructura con datos reales de prueba.                  |
 | 4   | 2025-06-16  | 0.5     | Interfaz actualizada con colores corporativos y accesibilidad visual básica.                     | Aprobado  | Paleta aprobada; accesibilidad en evaluación con usuarios finales.          |
 | 5   | 2025-06-20  | 0.6     | Se habilitó el relleno automático del formulario para transportistas.                            | Aprobado  | En pruebas de penetración y validación de logs.                              |
+| 6   | 2025-06-25  | 0.7     | Implementación del módulo de generación de informes estadísticos en PDF y Excel.                 | En pruebas| Validación con datos simulados, pendiente feedback funcional de Aduana.      |
+| 7   | 2025-06-28  | 0.8     | Integración parcial del sistema chileno con base de datos de aduanas argentinas.                | En desarrollo | Conexión API establecida, en revisión seguridad y sincronización de datos. |
